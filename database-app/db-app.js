@@ -12,7 +12,6 @@ app.get('/query', (req, res) => {
         } else {
             res.send('Query result: ' + JSON.stringify(result.rows));
         }
-        pool.end();
     });
 });
 
